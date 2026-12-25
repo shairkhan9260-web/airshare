@@ -1,0 +1,50 @@
+:root {
+    color-scheme: light dark;
+    --bg: #f4f6fb; --card: #ffffff; --text: #111827; --muted: #5b6475;
+    --line: #e3e7f0; --accent: #4f46e5; --soft: #eef0ff; --danger: #dc2626;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b0f19; --card: #141a28; --text: #e8ebf3; --muted: #9aa3b8;
+      --line: #263045; --accent: #6366f1; --soft: #1e2442; --danger: #f87171; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  main { max-width: 620px; margin: auto; padding: 32px 16px; }
+  header { display: flex; align-items: center; gap: 14px; }
+  .logo { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; font-size: 26px; color: #fff; background: linear-gradient(135deg, #4f46e5, #06b6d4); }
+  h1 { margin: 0; font-size: 1.7rem; line-height: 1.2; }
+  h2 { font-size: 1.05rem; margin: 28px 0 0; }
+  h3 { margin: 0; font-size: 1.05rem; }
+  p { margin: 0; }
+  .muted { color: var(--muted); font-size: .9rem; }
+  .badge { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 20px; padding: 10px 14px; border-radius: 12px; background: var(--soft); font-size: .92rem; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: #22c55e; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; margin-top: 14px; box-shadow: 0 6px 20px #0000000d; }
+  .tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin-bottom: 14px; border-radius: 12px; background: var(--bg); }
+  button, a.primary { font: inherit; font-weight: 600; font-size: .92rem; border: 1px solid transparent; border-radius: 10px; padding: 9px 16px; cursor: pointer; background: transparent; color: inherit; text-decoration: none; }
+  .tabs button.active { background: var(--card); color: var(--text); border-color: var(--line); }
+  .tabs button:not(.active) { color: var(--muted); }
+  button.primary, a.primary { background: var(--accent); color: #fff; }
+  button.ghost { border-color: var(--line); }
+  button.danger { color: var(--danger); }
+  button.link { margin-left: auto; padding: 0; color: var(--accent); }
+  button:disabled { opacity: .45; cursor: default; }
+  button:focus-visible, a:focus-visible, .drop:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .full { width: 100%; margin-top: 10px; padding: 12px; }
+  textarea, input { width: 100%; font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 11px 13px; }
+  textarea { min-height: 140px; resize: vertical; display: block; }
+  .drop { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 36px 16px; text-align: center; border: 2px dashed var(--line); border-radius: 14px; cursor: pointer; }
+  .drop:hover, .drop.over { border-color: var(--accent); background: var(--soft); }
+  .drop-icon { font-size: 28px; color: var(--accent); }
+  .hidden-input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .status { min-height: 1.4em; margin-top: 8px; text-align: center; color: var(--muted); font-size: .9rem; }
+  .count { display: inline-block; min-width: 24px; padding: 0 7px; border-radius: 99px; background: var(--soft); font-size: .85rem; text-align: center; }
+  .empty { margin-top: 14px; padding: 28px 16px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 18px; }
+  .item { display: flex; gap: 12px; }
+  .icon { flex: none; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; background: var(--soft); }
+  .body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+  pre { margin: 0; font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 220px; overflow: auto; }
+  strong { overflow-wrap: anywhere; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .row input { flex: 1 1 160px; width: auto; }
+  footer { text-align: center; margin-top: 24px; }
